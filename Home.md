@@ -57,7 +57,7 @@ In conclusion, this project uses:
 
 We assume that the project is still in the development stage - because the main contributors did not yet implement some modules, and there are still some open issues. Nevertheless, the number of commits is declining. So we assume that the project is in the development phase, but it is slowing down - a common issue with open-source projects; sometimes, they can freeze for a while.
 
-### Community
+## Community
 
 The core contributors also have a [Discord server](https://discord.gg/WsmqrcGqyE) with some community members. However, there are two disclaimers. The first disclaimer is that the community comprises people worldwide, so there is no standard timetable on which the community is online. The second disclaimer is that they are _"getting started,"_, so it is expected not to exist as much activity on the server.
 
