@@ -59,22 +59,6 @@ The principal purpose of this project is to help families in need to help, so to
 - Try to enter data.
 - Click on the "Pay" button without writing the input data needed.
 
-## Design
-
-Since we only have access to the application's front end, we cannot provide an architecture diagram.
-
-Regarding the first issue, we only did tests; we did not fix anything. This way, to improve the design of the web page, the second issue, we
-paid particular attention to how we made the plan.
-
-Such as how they deal with hierarchy such as:
-
-- How near do the titles come to the text?
-- What is their distance from the text above them?
-- Which elements/titles/text bodies are linked and which are not?"
-
-We also tried to match the design to the existing one as requested. We had crucial attention to
-alignment and whitespace to make them pixel-perfect and consistent throughout anything.
-
 ### Test plan
 
 One of the best forms of test documentation there is the test plan. We used a variation of the IBM test plan model. According to the IBM documentation, the test plan describes the scope of the overall test effort and provides a record of the test planning process. Typically, a test plan identifies requirements, risks, test cases, the test environments, business and quality objectives, test schedules, and other items. However, the test plan had to have some adaptations to enable the application of restrictions imposed by the nature of the language and project.

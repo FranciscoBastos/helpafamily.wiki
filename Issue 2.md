@@ -19,6 +19,20 @@ It is only necessary to fix the web page's content to be responsive enough on al
 
 ## Design
 
+Since we only have access to the application's front end, we cannot provide an architecture diagram.
+
+Regarding the first issue, we only did tests; we did not fix anything. This way, to improve the design of the web page, the second issue, we
+paid particular attention to how we made the plan.
+
+Such as how they deal with hierarchy such as:
+
+- How near do the titles come to the text?
+- What is their distance from the text above them?
+- Which elements/titles/text bodies are linked and which are not?"
+
+We also tried to match the design to the existing one as requested. We had crucial attention to
+alignment and whitespace to make them pixel-perfect and consistent throughout anything.
+
 ### Source code files
 
 ### Fix source code
