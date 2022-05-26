@@ -13,9 +13,9 @@ This project aims for us to take on the involvement of a software maintainer/evo
 
 Moreover, answer other questions that might be relevant to this project. Lastly, we should provide a brief insight into our assessment of the "maintainability" status (cost/effort to add/fix features/faults) of the project based on your experience while tackling the issues. For that, we can use a 6-scaled rating (A to F) or a Likert-scale (1 to 5) to score the quality level of knowledge artifacts (documentation, source code, community support, and others), detailing and explaining why you gave it that rating and suggesting concrete improvements on each artifact. So for this project, we developed two issues and a bonus issue (due to the simplicity of the second issue). To explain the process, we have made this wiki page. We divided this wiki section into four sections. The first section is this home page, and the remaining three pages are regarding the issues - page one for the first issue, and so on. For ease of navigation, the following link tree helps the reader navigate through this wiki:
 
-- [Issue one](https://github.com/FranciscoBastos/helpafamily/wiki/Issue1)
-- [Issue two](https://github.com/FranciscoBastos/helpafamily/wiki/Issue2)
-- [Issue three](https://github.com/FranciscoBastos/helpafamily/wiki/Issue3)
+- [Issue one](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-1)
+- [Issue two](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-2)
+- [Issue three](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-3)
 
 The following sections of this home page answer the questions:
 
