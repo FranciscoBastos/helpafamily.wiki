@@ -47,7 +47,7 @@ The principal purpose of this project is to help families in need to help, so to
 
 - ###### As a user, I want to be able to select at least one cause so that I can donate.
 
-![UC1](./Readme_images/UC01.png)
+<img width="1679" alt="UC01" src="https://user-images.githubusercontent.com/44166746/170466180-95bdd32d-3f5b-4259-9dd2-a99ef2ef9fbf.png">
 
 - To test this requirement, we  made three tests:
 
@@ -55,18 +55,18 @@ The principal purpose of this project is to help families in need to help, so to
 - Try to donate without selecting an amount.
 - Try to donate with a cause and an amount.
 
-- ###### As a user, I want to learn more about the hot meal donation so that I can be more involved in the cause and make a more thoughtful hot meal donation.
+- ###### As a user, I want to learn more about the hot meal donation to be more involved in the cause and make a more thoughtful hot meal donation.
 
-![UC2](./Readme_images/UC02.png)
+<img width="1679" alt="UC02" src="https://user-images.githubusercontent.com/44166746/170466228-ffa328fc-4682-4304-b23b-6dce85268ae8.png">
 
 - To test this requirement, we made two tests:
 
 - Click on Learn more button.
 - Click on donate button and make a donation.
 
-- ####### As a user, I want to learn more about the laptop for families donation to be more involved in a cause and make a more thoughtful donation.
+- ###### As a user, I want to learn more about the laptop for families donation to be more involved in a cause and make a more thoughtful donation.
 
-![UC3](./Readme_images/UC03.png)
+<img width="1675" alt="UC03" src="https://user-images.githubusercontent.com/44166746/170466337-4b501229-76bc-496b-a7e1-7165a18181be.png">
 
 - To test this requirement, we made two tests:
 
@@ -75,7 +75,8 @@ The principal purpose of this project is to help families in need to help, so to
 
 - ###### As a user, I want to be able to contact Margarita Humanitarian Foundation so that I can volunteer as a Doctor
 
-![UC4](./Readme_images/UC04.png)
+
+<img width="1671" alt="UC04" src="https://user-images.githubusercontent.com/44166746/170466411-9d00349e-51a3-46d0-befe-0120161d4e2b.png">
 
 - To test this requirement, we made one test:
 
@@ -83,7 +84,7 @@ The principal purpose of this project is to help families in need to help, so to
 
 - ###### As a user, I want to be able to pay a donation.
 
-![UC5](./Readme_images/UC05.png)
+<img width="1680" alt="UC05" src="https://user-images.githubusercontent.com/44166746/170466453-1b1031db-e4eb-46a8-936f-c282093a9610.png">
 
 - To test this requirement, we made many tests:
 
@@ -372,5 +373,3 @@ We submitted a pull request to the project's GitHub, which the reader can find [
 <a href="https://github.com/margaritahumanitarian/helpafamily/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=margaritahumanitarian/helpafamily" />
 </a>
-
-[![Powered by Vercel](public/images/powered-by-vercel.svg)](https://vercel.com?utm_source=margaritahumanitarian&utm_campaign=oss)
