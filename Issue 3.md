@@ -6,7 +6,7 @@
 
 ## Requirements
 
-## Design
+## Additional design elements
 
 ### Source code files
 

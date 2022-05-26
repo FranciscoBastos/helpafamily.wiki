@@ -17,22 +17,6 @@ This issue was not very important. It improves the website's responsiveness and 
 The main requirements of this issue are the same as one of the tests of the previous issue - issue one. The problem is: "As a user, I want to be able to select at least one cause so that I can donate." There are not many more restrictions regarding the requirements of this issue.
 It is only necessary to fix the web page's content to be responsive enough on all the platforms and devices. We noticed that the design was not responsive on all devices - for example, an iPad Mini. Now it is. We had to change the CSS, so now, it will be responsive on most mainstream devices if the pull request is accepted.
 
-## Design
-
-Since we only have access to the application's front end, we cannot provide an architecture diagram.
-
-Regarding the first issue, we only did tests; we did not fix anything. This way, to improve the design of the web page, the second issue, we
-paid particular attention to how we made the plan.
-
-Such as how they deal with hierarchy such as:
-
-- How near do the titles come to the text?
-- What is their distance from the text above them?
-- Which elements/titles/text bodies are linked and which are not?"
-
-We also tried to match the design to the existing one as requested. We had crucial attention to
-alignment and whitespace to make them pixel-perfect and consistent throughout anything.
-
 ### Source code files
 
 ### Fix source code

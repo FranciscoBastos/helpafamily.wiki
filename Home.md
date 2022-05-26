@@ -26,11 +26,12 @@ The following sections of this home page answer the questions:
 
 We have also added the following sections because we find them interesting:
 
+- Design
 - Community
 - Submit the fix
 - Contributors
 
-The first section is regarding the community of project maintainers and the second section proves that we have submitted the fix. The last section is a link tree for the main contributors to the project.
+The first section is regarding the design of the web-page. The second section regards the community of project maintainers and the third section proves that we have submitted the fix. The last section is a link tree for the main contributors to the project.
 ### How alive is the project?
 
 The project started in July of 2021. In the early stages of development, it has seen an early spike in activity. However, now it shows signs of a gradual [fade out](https://github.com/margaritahumanitarian/helpafamily/graphs/contributors) (as of the writing of this report). The project has 54 stars on GitHub and a community of 59 contributors. It also has 20 open issues and roughly 124 closed ones, with 95 forks. Despite not being a massive project, the authors of this report considered it an exciting project, and it is a way to help others in need using our skillset and field of study.
@@ -56,6 +57,22 @@ In conclusion, this project uses:
 ### Is the project in a development phase or maintenance/evolution phase?
 
 We assume that the project is still in the development stage - because the main contributors did not yet implement some modules, and there are still some open issues. Nevertheless, the number of commits is declining. So we assume that the project is in the development phase, but it is slowing down - a common issue with open-source projects; sometimes, they can freeze for a while.
+
+## Design
+
+This web application has fascinating architecture. The webpage does not follow a traditional web architecture - it does not have a back-end server or front-end server. There is an embedded business logic on the front-end files. So this is an embedded web page. It means that the back-end logic and the front-end logic are embedded on the same server. It is a server-side application. The same thing if we used a simple Java Spring application to load an HTML page. The only dynamic component on the entire website is the payment API. Despite that, this is only a web application that loads text content, informing the community about their endorsing charitable causes.
+
+Regarding the first issue, we only did tests; we did not fix anything. So in order to improve the design of the web page, we had solved the second and third issues, and we paid particular attention to how we made the plan.
+
+Such as how they deal with hierarchy such as:
+
+- How near do the titles come to the text?
+- What is their distance from the text above them?
+- Which elements/titles/text bodies are linked and which are not?"
+
+We also tried to match the design to the existing one as requested. We had crucial attention to alignment and whitespace to make it pixel-perfect and consistent throughout anything.
+
+Summing everything up, we do not have a highly complex architecture - as we noticed initially. This project is a simple web application to display information regarding the charity causes of the [Margarita Humanitarian Foundation](https://www.margaritahumanitarian.org/home) and enable the community to support some causes of their choice. So we do not possess a typical web architecture. However, this simplicity is acceptable because over-engineering the technology stack of this application is a big problem. It can complicate the design of a system without any apparent need, and it can jeopardize the web page without any apparent need. Sometimes it is just needed to follow the KISS rule. It is crucial to mention that they do not have much documentation. Furthermore, there are operational issues regarding that. It would be interesting for future work to document everything regarding this web application to help future contributors and the current maintainers better understand their work.
 
 ## Community
 
