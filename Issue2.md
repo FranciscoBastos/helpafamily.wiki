@@ -1,3 +1,0 @@
-# CES REPORT
-
-## The issue
