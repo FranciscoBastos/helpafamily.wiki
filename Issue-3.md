@@ -32,7 +32,7 @@ In order to fix this issue, we needed to change a few files:
 - components/CardsLayout.js
 
 | Hooks  |  Pages  | Components/email  | Components/form |
-| ---  | --  |   |  |
+| ---  | ---  | ---  | --- |
 | <img width="303" alt="stripe" src="https://user-images.githubusercontent.com/93655840/170682799-2079fe80-8171-4b65-8b67-a358e89412e1.png">   | <img width="315" alt="pages:api" src="https://user-images.githubusercontent.com/93655840/170682839-d1c41b6f-e1cd-4042-80ae-4e77765863b0.png">   | <img width="309" alt="components:email" src="https://user-images.githubusercontent.com/93655840/170682865-14fa32a8-f747-4c92-85ac-29ff09fcb185.png">  |  <img width="305" alt="componets3" src="https://user-images.githubusercontent.com/93655840/170682932-0543f682-c4fc-4c6a-b025-6a858b27bd44.png">
 
 ### Fix source code
