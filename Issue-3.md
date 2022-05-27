@@ -16,6 +16,8 @@ For this issue, the main requirement is to follow the Figma design and implement
 
 ## Designing the fix
 
+In order to visualize the dynamic behaviour of the issue, we created the following Activity Diagram:
+
 ![helpafamily](https://user-images.githubusercontent.com/93655840/170717028-a451e96b-7ed9-4d39-883e-cbd0242a2f0a.png)
 
 
