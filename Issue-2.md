@@ -18,7 +18,7 @@ The main requirements of this issue are the same as one of the tests of the prev
 It is only necessary to fix the web page's content to be responsive enough on all the platforms and devices. We noticed that the design was not responsive on all devices - for example, an iPad Mini. Now it is. We had to change the CSS, so now, it will be responsive on most mainstream devices if the pull request is accepted.
 
 ### Source code files
-To resolve this issue we only needed to change the component HotMealDaySection.js.
+To resolve this issue, we only needed to change the component HotMealDaySection.js.
 
 <img width="305" alt="component" src="https://user-images.githubusercontent.com/93655840/170677348-86adeb21-9439-43d4-bfe4-dbdc5b57aa8e.png">
 
@@ -31,6 +31,7 @@ We also changed the line that divides the two-paragraph to have the same colour 
 - ###### After the fix
 <img width="1033" alt="fixedIssue2" src="https://user-images.githubusercontent.com/93655840/170677180-7daca08a-e051-4f10-ba04-7d1183332015.png">
 
+The readers can observe the code below:
 
 ```javascript
 import { SVGHotMealDaySectionBackground, SVGQuotes } from './SVGBackgrounds';
