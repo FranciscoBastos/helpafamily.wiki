@@ -14,7 +14,10 @@ This issue is quite important because this component is not functional yet - we 
 
 For this issue, the main requirement is to follow the Figma design and implement the following user story: "As a Margarita foundation, I want to get the donor information and amount so I can identify the donor and make the transaction." Lastly, the final concern that we should have is to create a general donation component to be utilized by other components that will default to all causes. So we must consider the other component's architectures so other modules can reutilize ours.
 
-## Additional design elements
+## Designing the fix
+
+![helpafamily](https://user-images.githubusercontent.com/93655840/170717028-a451e96b-7ed9-4d39-883e-cbd0242a2f0a.png)
+
 
 ### Source code files
 
