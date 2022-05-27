@@ -37,6 +37,15 @@ In order to fix this issue, we needed to change a few files:
 
 ### Fix source code
 
+-After Fix
+
+| Home Page  | Payment Page  |
+| ---  | ---  |
+|<img width="1678" alt="Captura de ecrã 2022-05-27, às 11 57 34" src="https://user-images.githubusercontent.com/93655840/170686939-f12f3e43-f1c2-4033-8e17-61c3c61012f4.png">|
+<img width="1677" alt="Captura de ecrã 2022-05-27, às 11 57 48" src="https://user-images.githubusercontent.com/93655840/170686945-5d687d98-872c-4c66-9904-9d932868360f.png">|
+
+
+
 
 ```javascript
 import React from 'react';
