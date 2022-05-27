@@ -48,6 +48,8 @@ To solve this issue, more specifically to do the payments integration, we used a
 
 In this section is presented the code added and modified:
 
+Starting with the implementation of Stripe Session hook:
+
 ```javascript
 import React from 'react';
 import { useRouter } from 'next/router';
@@ -247,7 +249,7 @@ export default function MainDonation() {
 ```
 
 
-Home page, main component:
+Added home page, main component:
 
 ```javascript
 import Image from 'next/image';
@@ -349,7 +351,7 @@ export default HeroSectionModified;
 ```
 
 
-CSS changes : 
+Additional CSS changes : 
 ```javascript
 import PropTypes from 'prop-types';
 import React from 'react';
