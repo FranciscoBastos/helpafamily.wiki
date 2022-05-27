@@ -28,7 +28,6 @@ In order to fix this issue, we needed to change a few files:
 - components/PrimaryLayout.js
 - components/MainDonation.js
 - components/HeroSectionModified.js
-- components/HeroSectionModified.js
 - components/CardsLayout.js
 
 | Hooks  |  Pages  | Components/email  | Components/form |
@@ -37,7 +36,7 @@ In order to fix this issue, we needed to change a few files:
 
 ### Fix source code
 
-To solve this issue, more specifically to do the payments integration, we used an API gateway from the Stripe platform, that was previously implemented. To do that, we had to create a new component named``` MainDonation``` and also to create a custom hook named ``` useStripeSessionWithUserInfo ```, this hook sends a request to the Back-end, which later makes a request to the stripe's API with the goal of creating a custom section where it is possible to pass the data sent by the component and apply it in the Stripe form, due to the fact that stripe does not allow passing parameters by getting requests directly.
+To solve this issue, more specifically to do the payments integration, we used an API gateway from the Stripe platform, that was previously implemented. To do that, we had to create a new component named ```HeroSectionModified ``` that contains ``` MainDonation``` and also to create a custom hook named ``` useStripeSessionWithUserInfo ```, this hook sends a request to the Back-end, which later makes a request to the stripe's API with the goal of creating a custom section where it is possible to pass the data sent by the component and apply it in the Stripe form, due to the fact that stripe does not allow passing parameters by getting requests directly.
 
 - ###### After the fix
 
