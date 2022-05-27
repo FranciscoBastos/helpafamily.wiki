@@ -23,28 +23,12 @@ To resolve this issue we only needed to change the component HotMealDaySection.j
 <img width="305" alt="component" src="https://user-images.githubusercontent.com/93655840/170677348-86adeb21-9439-43d4-bfe4-dbdc5b57aa8e.png">
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ### Fix source code
 
 The problem with this issue was that the layout of this section was shrunk every 1024px screen size. So in order to fix this, we changed some CSS properties so that the bug was fixed, to avoid any future problems similar to this one, we made the layout of this component responsive in every screen size.
 We also changed the line that divides the two-paragraph to have the same colour as the other lines on sections that can be found across the page to maintain the consistency of the designs.
 
-- After the fix
-
+- ###### After the fix
 <img width="1033" alt="fixedIssue2" src="https://user-images.githubusercontent.com/93655840/170677180-7daca08a-e051-4f10-ba04-7d1183332015.png">
 
 
