@@ -16,7 +16,7 @@ Moreover, answer other questions that might be relevant to this project. Lastly,
 - [Issue 1](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-1)
 - [Issue 2](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-2)
 - [Issue 3](https://github.com/FranciscoBastos/helpafamily/wiki/Issue-3)
-- [Project Maintainability Status](<https://github.com/FranciscoBastos/helpafamily/wiki/Project_Maintainability_Status)
+- [Project Maintainability Status](https://github.com/FranciscoBastos/helpafamily/wiki/Project_Maintainability_Status)
 
 The following sections of this home page answer the questions:
 
